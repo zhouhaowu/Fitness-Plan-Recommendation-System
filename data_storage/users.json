@@ -1,0 +1,240 @@
+{
+  "周昊武": {
+    "password": "8d251969419b08f59430ef04e0399624801f79fcc8d3baa5b6fa9558e71b2175",
+    "email": "1438446177@qq.com",
+    "created_at": "2026-01-26T14:51:17.487337",
+    "profile": {
+      "age": 50,
+      "height": 190,
+      "weight": 65,
+      "bmi": 18.005540166204987,
+      "heart_rate": null,
+      "fitness_level": 0.5,
+      "goals": {
+        "endurance": 10,
+        "flexibility": 8,
+        "muscle_gain": 0,
+        "weight_loss": 9
+      }
+    },
+    "level": 2,
+    "exp": 30
+  },
+  "屈昊文": {
+    "password": "8d251969419b08f59430ef04e0399624801f79fcc8d3baa5b6fa9558e71b2175",
+    "email": "1438446177@qq.com",
+    "created_at": "2026-01-26T14:52:39.667649",
+    "profile": {
+      "age": null,
+      "height": null,
+      "weight": null,
+      "bmi": null,
+      "heart_rate": null,
+      "fitness_level": 0.5,
+      "goals": {
+        "weight_loss": 0,
+        "muscle_gain": 0,
+        "endurance": 0,
+        "flexibility": 0
+      }
+    },
+    "level": 1,
+    "exp": 0
+  },
+  "test_user_fat_loss": {
+    "password": "ecd71870d1963316a97e3ac3408c9835ad8cf0f3c1bc703527c30265534f75ae",
+    "email": "fat_loss@test.com",
+    "created_at": "2026-01-26T15:04:31.405101",
+    "profile": {
+      "age": 30,
+      "height": 175,
+      "weight": 80,
+      "bmi": 26.122448979591837,
+      "heart_rate": null,
+      "fitness_level": 0.5,
+      "goals": {
+        "weight_loss": 0,
+        "muscle_gain": 0,
+        "endurance": 0,
+        "flexibility": 0
+      },
+      "goal_weight_loss": 0.9,
+      "goal_muscle_gain": 0.1,
+      "goal_endurance": 0.5,
+      "goal_flexibility": 0.3,
+      "experience_years": 2,
+      "weekly_frequency": 4,
+      "avg_session_duration": 60
+    },
+    "level": 1,
+    "exp": 0
+  },
+  "test_user_muscle": {
+    "password": "ecd71870d1963316a97e3ac3408c9835ad8cf0f3c1bc703527c30265534f75ae",
+    "email": "muscle@test.com",
+    "created_at": "2026-01-26T15:04:31.409812",
+    "profile": {
+      "age": 25,
+      "height": 175,
+      "weight": 65,
+      "bmi": 21.224489795918366,
+      "heart_rate": null,
+      "fitness_level": 0.6,
+      "goals": {
+        "weight_loss": 0,
+        "muscle_gain": 0,
+        "endurance": 0,
+        "flexibility": 0
+      },
+      "goal_weight_loss": 0.1,
+      "goal_muscle_gain": 0.9,
+      "goal_endurance": 0.3,
+      "goal_flexibility": 0.2,
+      "experience_years": 3,
+      "weekly_frequency": 5,
+      "avg_session_duration": 90
+    },
+    "level": 1,
+    "exp": 0
+  },
+  "young_athlete": {
+    "password": "ecd71870d1963316a97e3ac3408c9835ad8cf0f3c1bc703527c30265534f75ae",
+    "email": "athlete@test.com",
+    "created_at": "2026-01-26T15:10:36.801219",
+    "profile": {
+      "age": 22,
+      "height": 178,
+      "weight": 70,
+      "bmi": 22.093170054286073,
+      "heart_rate": null,
+      "fitness_level": 0.8,
+      "goals": {
+        "weight_loss": 0,
+        "muscle_gain": 0,
+        "endurance": 0,
+        "flexibility": 0
+      },
+      "goal_weight_loss": 0.2,
+      "goal_muscle_gain": 0.7,
+      "goal_endurance": 0.5,
+      "goal_flexibility": 0.3,
+      "experience_years": 4,
+      "weekly_frequency": 5,
+      "avg_session_duration": 90
+    },
+    "level": 1,
+    "exp": 0
+  },
+  "middle_age_weightloss": {
+    "password": "ecd71870d1963316a97e3ac3408c9835ad8cf0f3c1bc703527c30265534f75ae",
+    "email": "weightloss@test.com",
+    "created_at": "2026-01-26T15:10:36.964874",
+    "profile": {
+      "age": 45,
+      "height": 170,
+      "weight": 85,
+      "bmi": 29.411764705882355,
+      "heart_rate": null,
+      "fitness_level": 0.3,
+      "goals": {
+        "weight_loss": 0,
+        "muscle_gain": 0,
+        "endurance": 0,
+        "flexibility": 0
+      },
+      "goal_weight_loss": 0.9,
+      "goal_muscle_gain": 0.1,
+      "goal_endurance": 0.4,
+      "goal_flexibility": 0.2,
+      "experience_years": 0.5,
+      "weekly_frequency": 3,
+      "avg_session_duration": 45
+    },
+    "level": 1,
+    "exp": 0
+  },
+  "senior_health": {
+    "password": "ecd71870d1963316a97e3ac3408c9835ad8cf0f3c1bc703527c30265534f75ae",
+    "email": "senior@test.com",
+    "created_at": "2026-01-26T15:10:37.025712",
+    "profile": {
+      "age": 65,
+      "height": 165,
+      "weight": 70,
+      "bmi": 25.71166207529844,
+      "heart_rate": null,
+      "fitness_level": 0.4,
+      "goals": {
+        "weight_loss": 0,
+        "muscle_gain": 0,
+        "endurance": 0,
+        "flexibility": 0
+      },
+      "goal_weight_loss": 0.3,
+      "goal_muscle_gain": 0.2,
+      "goal_endurance": 0.2,
+      "goal_flexibility": 0.8,
+      "experience_years": 2,
+      "weekly_frequency": 4,
+      "avg_session_duration": 30
+    },
+    "level": 1,
+    "exp": 0
+  },
+  "underweight_gain": {
+    "password": "ecd71870d1963316a97e3ac3408c9835ad8cf0f3c1bc703527c30265534f75ae",
+    "email": "gain@test.com",
+    "created_at": "2026-01-26T15:10:37.074261",
+    "profile": {
+      "age": 28,
+      "height": 175,
+      "weight": 55,
+      "bmi": 17.959183673469386,
+      "heart_rate": null,
+      "fitness_level": 0.5,
+      "goals": {
+        "weight_loss": 0,
+        "muscle_gain": 0,
+        "endurance": 0,
+        "flexibility": 0
+      },
+      "goal_weight_loss": 0.0,
+      "goal_muscle_gain": 0.9,
+      "goal_endurance": 0.3,
+      "goal_flexibility": 0.2,
+      "experience_years": 1.5,
+      "weekly_frequency": 4,
+      "avg_session_duration": 60
+    },
+    "level": 1,
+    "exp": 0
+  },
+  "beginner": {
+    "password": "ecd71870d1963316a97e3ac3408c9835ad8cf0f3c1bc703527c30265534f75ae",
+    "email": "beginner@test.com",
+    "created_at": "2026-01-26T15:10:37.124499",
+    "profile": {
+      "age": 30,
+      "height": 170,
+      "weight": 68,
+      "bmi": 23.529411764705884,
+      "heart_rate": null,
+      "fitness_level": 0.2,
+      "goals": {
+        "weight_loss": 0,
+        "muscle_gain": 0,
+        "endurance": 0,
+        "flexibility": 0
+      },
+      "goal_weight_loss": 0.5,
+      "goal_muscle_gain": 0.5,
+      "goal_endurance": 0.3,
+      "goal_flexibility": 0.3,
+      "experience_years": 0.2,
+      "weekly_frequency": 2,
+      "avg_session_duration": 30
+    },
+    "level": 1,
+    "exp": 0
+  }
+}
